@@ -1,0 +1,15 @@
+/build/
+/build-vs/
+/build-vs-cuda/
+/build-vs-cuda-nmake/
+/build-qt/
+/dist/
+/third_party/llama.cpp/
+/out/
+/data/
+/models/**
+!/models/README.md
+*.sqlite3
+*.db
+.env
+*.log

@@ -1,0 +1,9 @@
+<Project>
+  <!-- CMake's temporary CUDA compiler probe always builds Debug; embedded CUDA debug data avoids MSVC 19.52 C1902. -->
+  <ItemDefinitionGroup Condition="'$(ProjectName)' == 'CompilerIdCUDA'">
+    <CudaCompile>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <HostDebugInfo>false</HostDebugInfo>
+    </CudaCompile>
+  </ItemDefinitionGroup>
+</Project>
